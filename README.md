@@ -1,5 +1,7 @@
 # Shadowrocket-rules
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 
 适用于 [Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118) 的代理分流规则配置，解决国内直连 + 海外代理的自动分流需求。
 
